@@ -4,7 +4,7 @@
 
 ### Discover More Assets. Expand Your Attack Surface. Hunt Like a Pro.
 
-<img src="banner.png" width="100%" alt="Subdomain Enumeration Banner">
+<img src="subdomain enumeration like pro.png" width="100%" alt="Subdomain Enumeration Banner">
 
 <br>
 
