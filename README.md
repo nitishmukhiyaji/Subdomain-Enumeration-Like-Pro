@@ -9,13 +9,13 @@
 
 <br>
 
-![GitHub Repo stars](https://img.shields.io/github/stars/nitishmukhiyaji/subdomain-enumeration-mastery?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/nitishmukhiyaji/subdomain-enumeration-mastery?style=for-the-badge)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/nitishmukhiyaji/subdomain-enumeration-mastery?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/nitishmukhiyaji/subdomain-enumeration-mastery?style=for-the-badge)
-![Cyber Security](https://img.shields.io/badge/Cyber-Security-00ff00?style=for-the-badge)
-![Bug Bounty](https://img.shields.io/badge/Bug-Bounty-orange?style=for-the-badge)
-![Recon](https://img.shields.io/badge/Recon-Professional-blue?style=for-the-badge)
+![GitHub Repo stars](https://img.shields.io/github/stars/nitishmukhiyaji/Subdomain-Enumeration-Like-Pro?style=for-the-badge)
+
+![GitHub forks](https://img.shields.io/github/forks/nitishmukhiyaji/Subdomain-Enumeration-Like-Pro?style=for-the-badge)
+
+![GitHub Repo Size](https://img.shields.io/github/repo-size/nitishmukhiyaji/Subdomain-Enumeration-Like-Pro?style=for-the-badge)
+
+![GitHub last commit](https://img.shields.io/github/last-commit/nitishmukhiyaji/Subdomain-Enumeration-Like-Pro?style=for-the-badge)
 
 <h3>🚀 A Complete Practical Guide to Modern Subdomain Enumeration</h3>
 
